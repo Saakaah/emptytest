@@ -70,12 +70,5 @@ Ideal transfer time (minutes): 1.3333333333333333
 ## Files
 
 - `lab10_estimator.py` – main program
-- `first_program.py` – Task 1 introductory program
 
-## Author / Group Information
 
-- Name: ____________________
-- Roll No: ____________________
-- Group (if applicable): ____________________
-- Instructor: ____________________
-- Course: CS-117 Introduction to ICT
